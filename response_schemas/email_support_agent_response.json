@@ -1,0 +1,22 @@
+{
+  "agent_name": "Email Support Agent",
+  "agent_id": "69a0de81d8049284e8798d09",
+  "description": "Processes inbound customer email queries. Reads the customer's message, searches knowledge base for resolution, drafts a detailed professional response, and sends it via Gmail. Creates HubSpot ticket if escalation needed.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "email_sent": "boolean",
+    "email_summary": "string",
+    "ticket_created": "boolean",
+    "ticket_id": "string",
+    "status": "string"
+  },
+  "example_response": {
+    "email_sent": false,
+    "email_summary": "Summary of the email response sent",
+    "ticket_created": false,
+    "ticket_id": "The HubSpot ticket ID if created",
+    "status": "Status of the email processing - resolved or escalated"
+  }
+}

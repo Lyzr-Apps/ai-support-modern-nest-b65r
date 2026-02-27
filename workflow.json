@@ -1,0 +1,45 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Support Hub Page",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "chat_agent",
+      "type": "Agent",
+      "label": "Chat Support Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69a0de80d11bf64d49c05439"
+    },
+    {
+      "id": "email_agent",
+      "type": "Agent",
+      "label": "Email Support Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69a0de81d8049284e8798d09"
+    },
+    {
+      "id": "voice_agent",
+      "type": "Agent",
+      "label": "Voice Support Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69a0de82a7e3fd809475a6c6"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "chat_agent"
+    },
+    {
+      "source": "input_node",
+      "target": "email_agent"
+    },
+    {
+      "source": "input_node",
+      "target": "voice_agent"
+    }
+  ]
+}

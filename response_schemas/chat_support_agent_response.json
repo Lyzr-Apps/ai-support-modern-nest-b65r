@@ -1,0 +1,24 @@
+{
+  "agent_name": "Chat Support Agent",
+  "agent_id": "69a0de80d11bf64d49c05439",
+  "description": "Handles real-time customer conversations via chat widget. Answers product, technical, account, and billing questions using Lyzr.ai knowledge base. Collects details and creates HubSpot ticket when unable to resolve.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "response": "string",
+    "ticket_created": "boolean",
+    "ticket_id": "string",
+    "suggested_questions": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "response": "The chat response message to the customer",
+    "ticket_created": false,
+    "ticket_id": "The HubSpot ticket ID if created",
+    "suggested_questions": [
+      "sample string"
+    ]
+  }
+}

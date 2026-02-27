@@ -1,0 +1,33 @@
+{
+  "agents": [
+    {
+      "name": "Chat Support Agent",
+      "agent_id": "69a0de80d11bf64d49c05439",
+      "type": "chat",
+      "has_knowledge_base": true,
+      "has_voice": false,
+      "tools": ["hubspot"]
+    },
+    {
+      "name": "Email Support Agent",
+      "agent_id": "69a0de81d8049284e8798d09",
+      "type": "email",
+      "has_knowledge_base": true,
+      "has_voice": false,
+      "tools": ["gmail", "hubspot"]
+    },
+    {
+      "name": "Voice Support Agent",
+      "agent_id": "69a0de82a7e3fd809475a6c6",
+      "type": "voice",
+      "has_knowledge_base": true,
+      "has_voice": true,
+      "tools": ["hubspot"]
+    }
+  ],
+  "knowledge_base": {
+    "rag_id": "69a0de2900c2d274880eff45",
+    "rag_name": "lyzraisupportkb4cn8",
+    "name": "lyzr_ai_support_kb"
+  }
+}

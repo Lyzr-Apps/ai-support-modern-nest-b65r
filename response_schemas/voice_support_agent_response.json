@@ -1,0 +1,8 @@
+{
+  "agent_name": "Voice Support Agent",
+  "agent_id": "69a0de82a7e3fd809475a6c6",
+  "description": "Conducts inbound voice conversations with customers. Provides verbal guidance on product features, troubleshooting steps, and account issues. Collects details and creates HubSpot ticket for unresolved issues.",
+  "agent_type": "voice",
+  "accessor": "websocket",
+  "auto_generated": true
+}
